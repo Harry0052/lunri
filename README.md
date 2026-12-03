@@ -1,5 +1,7 @@
 # Lunri
 
+**[Open the live benchmark explorer](https://lunri-benchmark.harrymalhi.chatgpt.site/)**
+
 [![CI](https://github.com/Harry0052/lunri/actions/workflows/ci.yml/badge.svg)](https://github.com/Harry0052/lunri/actions/workflows/ci.yml) [![MIT license](https://img.shields.io/badge/license-MIT-02a568)](LICENSE)
 
 **Browser benchmark explorer:** run `make demo`, then open [localhost:8800](http://127.0.0.1:8800). Compare real GPU energy per correct answer from [a public study](docs/data-sources.md), or inspect your own local Lunri evaluation JSON without uploading it.
@@ -152,6 +154,6 @@ flowchart LR
     Browser --> Metric[Joules per correct answer and accuracy interval]
 ```
 
-Use `make test` for CLI and dashboard metric checks. For Pages, configure the repository's
-Pages source as GitHub Actions; the deployment workflow publishes from `main`.
+Use `make test` for CLI and dashboard metric checks. The linked public demo is hosted on ChatGPT Sites. For a repository-managed mirror,
+set the Pages source to GitHub Actions; the checked-in Pages workflow deploys from `main`.
 See [contributing](CONTRIBUTING.md) and [license](LICENSE).
