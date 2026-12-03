@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Inspect energy per correct answer using public measurements or your own Lunri runs.">
+  <title>Lunri / Energy per correct answer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" type="module"></script>
+</head>
+<body>
+<header><a href="./" class="logo">LUNRI<span> / LAB</span></a><a href="https://github.com/Harry0052/lunri">GitHub ↗</a></header>
+<main>
+  <div class="intro">
+    <p class="eyebrow">LOCAL AI · BENCHMARK EXPLORER</p>
+    <h1>How much energy<br>buys a correct answer?</h1>
+    <p>Lower energy per attempt can look good even when the model makes more mistakes. Compare energy divided by <em>correct</em> answers, then check whether accuracy clears your floor.</p>
+  </div>
+  <section aria-labelledby="public-heading">
+    <div class="section-top"><h2 id="public-heading">Public measurements</h2><span class="badge">GPU · RECORDED</span></div>
+    <p>Qwen3-8B on Belebele, measured by <a href="https://github.com/MichiganNLP/language-energy-divide">The Language–Energy Divide</a>. These are readings from the study’s GPU, not Lunri invoice results or a new measurement.</p>
+    <div class="controls">
+      <label>Language A <select id="left"></select></label>
+      <label>Language B <select id="right"></select></label>
+      <label>Scoring rule <select id="scoring"><option value="strict">Strict answer</option><option value="lenient">Lenient answer</option></select></label>
+      <label>Accuracy floor <span class="range"><input id="floor" type="range" min="0" max="100" value="80"> <output id="floor-label" for="floor">80%</output></span></label>
+    </div>
+    <p id="source-status" role="status">Loading the public benchmark…</p>
+    <div id="cards" class="cards" aria-live="polite"></div>
+    <p class="note">Both selections use one model and the original study’s whole GPU run energy, including unsuccessful items. Only the scoring denominator changes between strict and lenient for the same language. Intervals apply to accuracy, not energy.</p>
+  </section>
+  <section aria-labelledby="report-heading">
+    <div class="section-top"><h2 id="report-heading">Compare your Lunri run</h2><span class="badge">ON THIS DEVICE</span></div>
+    <p>Open a report from <code>lunri eval</code> to compare your large, small and fallback workflows. Your file stays in this browser. Missing or simulated energy is never presented as measured.</p>
+    <label class="file">Lunri evaluation JSON <input id="local-file" type="file" accept=".json,application/json"></label>
+    <p id="local-status" role="status"></p><div id="local-cards" class="cards"></div>
+  </section>
+  <footer><a href="https://github.com/Harry0052/lunri">Lunri source · MIT</a><a href="data/LICENSE-Apache-2.0.txt">Dataset · Apache 2.0</a><a href="data/belebele.json">Download prepared aggregates</a></footer>
+</main>
+</body>
+</html>

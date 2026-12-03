@@ -115,7 +115,7 @@ def compare_repetitions(bodies: list[dict]) -> dict:
             if energy.get("label") != "MEASURED" or energy.get("trace_status") != "complete":
                 measured = False
     same_ids = len(set(id_lists)) == 1
-    same_boundary = len(set(boundaries)) == 1 and boundaries[0] is not None
+    same_boundary = len(set(boundaries)) == 1 and bool(boundaries[0])
     if not same_ids:
         claim = "rejected"
     elif not measured or not same_boundary:
@@ -193,7 +193,7 @@ def _one(row, strategy, client, *, small, large, timeout, temperature, revisions
         "arm": strategy,
         "call_count": len(bundle["calls"]),
         "calls": bundle["calls"],
-        "correct": match,
+        "correct": verdict == "correct",
         "elapsed_s": sum(call["latency_s"] for call in bundle["calls"]),
         "errors": bundle["errors"],
         "fallback": bundle["fallback"],

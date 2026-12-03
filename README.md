@@ -1,5 +1,9 @@
 # Lunri
 
+[![CI](https://github.com/Harry0052/lunri/actions/workflows/ci.yml/badge.svg)](https://github.com/Harry0052/lunri/actions/workflows/ci.yml) [![MIT license](https://img.shields.io/badge/license-MIT-02a568)](LICENSE)
+
+**Browser benchmark explorer:** run `make demo`, then open [localhost:8800](http://127.0.0.1:8800). Compare real GPU energy per correct answer from [a public study](docs/data-sources.md), or inspect your own local Lunri evaluation JSON without uploading it.
+
 Lunri shortens a prompt, grades both versions, and runs them on each model you select. The no-key demo uses a fixture provider. Dollar amounts appear only when you supply a price. Watt-hours appear only when you select a cited assumption, and the report says that figure is not a measurement of this computer.
 
 The invoice benchmark is still here: a larger local model, a smaller local model, and the smaller model plus a check that can escalate. It reports accuracy with a 95% Wilson interval and measured energy only when a meter actually sampled the run. Version 0.2.0 was built and tested on Ubuntu Linux. It was not run on a Mac. No energy saving is claimed.
@@ -17,7 +21,7 @@ python -m pip install -e .
 lunri prompt --demo --input-usd-per-million 1 --output-usd-per-million 1
 ```
 
-That reads `src/lunri/data/prompts/redundant.txt`, removes filler and repeated sentences, grades both prompts on clarity, redundancy, specificity, and token efficiency, and runs `mock-small` and `mock-large`. The report is `runs/prompt-comparison.json`. On 2026-11-23 this command exited 0 in about 0.005s. The optimized prompt was `I need a summary of the notes. the summary must be under 50 words.` The mock-small delta was 48 input tokens, 2 output tokens, `0.000050` USD, and `0.000956` watt-hours. Those dollar figures use the `$1` per million tokens typed in the command. They are not a vendor price. The watt-hours multiply output tokens by 1.72 joules, from the A100 output-length fit in https://arxiv.org/abs/2512.01644 (section 4.3.1, accessed 2026-11-23), divided by 3600. That is not this computer's electricity.
+The synthetic fixture exercises the offline plumbing only. The report is saved in `runs/prompt-comparison.json`; fixture estimates are not real model measurements.
 
 Your own prompt, still with no key:
 
@@ -136,3 +140,18 @@ The dataset has 30 dev rows, 30 held-out rows, and 3 smoke rows. Families do not
 ## Limits
 
 Ollama, Qwen, and `powermetrics` were not run here. Zeus was inspected and not installed. A batch energy figure divided by attempts is an average, not a per-invoice meter reading. Optimization overhead was not measured, so break-even on a real run stays unavailable. The mock held-out score is the line parser missing other layouts, not a judgment of Qwen.
+
+## Browser demo architecture
+
+```mermaid
+flowchart LR
+    CSV[Public benchmark aggregates] --> Check[Python checksum and validation]
+    Check --> JSON[Static licensed JSON]
+    JSON --> Browser[Browser comparison]
+    Report[Local Lunri evaluation JSON] --> Browser
+    Browser --> Metric[Joules per correct answer and accuracy interval]
+```
+
+Use `make test` for CLI and dashboard metric checks. For Pages, configure the repository's
+Pages source as GitHub Actions; the deployment workflow publishes from `main`.
+See [contributing](CONTRIBUTING.md) and [license](LICENSE).
