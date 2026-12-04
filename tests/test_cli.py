@@ -111,6 +111,28 @@ class CliTests(unittest.TestCase):
         self.assertEqual(completed.returncode, 0, completed.stderr)
         self.assertNotIn("should-not-appear", completed.stdout + completed.stderr)
 
+    def test_prompt_demo_names_the_fixture_provider(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            stdout = io.StringIO()
+            with contextlib.redirect_stdout(stdout):
+                code = main(
+                    [
+                        "prompt",
+                        "--demo",
+                        "--runs-dir",
+                        str(Path(tmp) / "runs"),
+                        "--input-usd-per-million",
+                        "1",
+                        "--output-usd-per-million",
+                        "1",
+                    ]
+                )
+        text = stdout.getvalue()
+        self.assertEqual(code, 0, text)
+        self.assertIn("inference SIMULATED", text)
+        self.assertIn("provider fixture: MockProvider", text)
+        self.assertIn("Not a live model and not a measurement of this computer", text)
+
 
 if __name__ == "__main__":
     unittest.main()

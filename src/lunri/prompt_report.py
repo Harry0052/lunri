@@ -4,8 +4,13 @@ from __future__ import annotations
 
 
 def render_prompt_report(body: dict) -> str:
-    lines = [
-        f"inference {body['inference_label']}",
+    lines = [f"inference {body['inference_label']}"]
+    if body.get("inference_label") == "SIMULATED":
+        lines.append(
+            "provider fixture: MockProvider. Token counts, costs, and watt-hours "
+            "from this provider are simulated. Not a live model and not a measurement of this computer."
+        )
+    lines.extend([
         "Side-by-side prompt comparison. Deltas are original minus optimized.",
         "A positive token, cost, or watt-hour delta means the optimized prompt used less.",
         "This is not a measured saving on this computer unless a meter reading is shown.",
@@ -15,7 +20,7 @@ def render_prompt_report(body: dict) -> str:
         "optimized prompt:",
         _block(body["optimized_prompt"]),
         "changes:",
-    ]
+    ])
     for change in body["changes"]:
         lines.append(f"  {change['kind']}: {change['detail']}")
     lines.append("grades:")

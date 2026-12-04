@@ -1,6 +1,6 @@
 # Third-party notices
 
-Lunri 0.1.1 original code is under the MIT license in `LICENSE`. Copyright (c) 2026 Harry Malhi.
+Lunri original code is under the MIT license in `LICENSE`. Copyright (c) 2026 Harry Malhi. Package version 0.3.0.
 
 No third-party code is vendored. The browser demo redistributes public benchmark aggregates under Apache 2.0; see [provenance](docs/data-sources.md) and the [upstream license](demo/data/LICENSE-Apache-2.0.txt). The runtime uses the Python standard library only. Nothing from the projects below was modified or copied. Their text stays in their repositories. If a later stage imports one of them, this file has to be updated and that project's license has to ship with the import.
 

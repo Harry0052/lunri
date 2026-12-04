@@ -25,3 +25,7 @@ Observed 2026-11-18 on the computer that built this stage. These commands were r
 Build notes from outside this repository are not included. `Lunri_Lab.zip` and `Lunri_YC_Application.md` are not in the tree. There is no simulator to preserve.
 
 `lunri doctor` on this guest reports Linux, x86_64, 4 CPUs, 16003 MiB, Python 3.12.3. It does not name a Mac model. Ollama is skipped because it is not on `PATH`. The energy line is labeled SIMULATED because no sensor was sampled and no wattage was estimated.
+
+## Rechecked 2026-12-04
+
+Another Linux guest, `uname -srm` = `Linux 6.12.115+ x86_64`, Python 3.12.3. `ollama`, `nvidia-smi`, `powermetrics`, and `sensors` were absent. `/sys/class/powercap` was absent. `/sys/class/power_supply` existed and was empty. No local joules were recorded. The public demo uses the pinned study instead. See [validation](validation.md).

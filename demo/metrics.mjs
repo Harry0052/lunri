@@ -24,6 +24,39 @@ export function publicRow(row, scoring, floor) {
   };
 }
 
+export function publicFinding(rows) {
+  if (!Array.isArray(rows) || rows.length === 0) throw new Error("No public rows");
+  for (const row of rows) {
+    if (!row || typeof row.id !== "string" || typeof row.name !== "string") throw new Error("Invalid public row");
+    if (!Number.isFinite(row.joules) || row.joules <= 0) throw new Error("Invalid joules");
+    if (!Number.isInteger(row.attempts) || row.attempts <= 0) throw new Error("Invalid attempts");
+    if (!Number.isInteger(row.strict) || !Number.isInteger(row.lenient)) throw new Error("Invalid scores");
+    if (row.strict < 0 || row.lenient < row.strict || row.lenient > row.attempts) throw new Error("Scores out of range");
+  }
+  const low = rows.reduce((best, row) => (row.joules < best.joules ? row : best));
+  const high = rows.reduce((best, row) => (row.joules > best.joules ? row : best));
+  const strictPerCorrectRatio = low.strict > 0 && high.strict > 0
+    ? (high.joules / high.strict) / (low.joules / low.strict) : null;
+  return {
+    languages: rows.length,
+    responses: rows.reduce((n, row) => n + row.attempts, 0),
+    low, high,
+    energyRatio: high.joules / low.joules,
+    strictPerCorrectRatio,
+    strictZero: rows.filter(row => row.strict === 0).map(row => row.name),
+  };
+}
+
+export function providerNote(report) {
+  if (report?.inference_label === "SIMULATED" || report?.backend === "mock") {
+    return "Fixture provider. This report is simulated: a deterministic stand-in, not a live model, and its energy is not a measurement.";
+  }
+  if (report?.inference_label === "REAL") {
+    return "Inference is labeled REAL. Energy is shown only when this file records a complete measured trace.";
+  }
+  return "Unrecognized provider label.";
+}
+
 export function localRows(report) {
   if (!["REAL", "SIMULATED"].includes(report?.inference_label) || !report.config || !report.strategies)
     throw new Error("This file is not a Lunri evaluation report.");
@@ -49,5 +82,9 @@ export function localRows(report) {
       quality:accuracy(strategy.correct,strategy.attempts,report.config.quality_target,
         report.config.minimum_attempts_for_decision)};
   });
-  return {rows, comparable:rows.length > 1 && rows.every(row => row.boundary && row.boundary === rows[0].boundary)};
+  return {
+    rows,
+    comparable: rows.length > 1 && rows.every(row => row.boundary && row.boundary === rows[0].boundary),
+    providerNote: providerNote(report),
+  };
 }
