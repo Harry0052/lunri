@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "lunri"
-version = "0.2.0"
-description = "Compare an original prompt with a shorter one, and keep a local invoice benchmark. Mock mode needs no API key."
+version = "0.3.0"
+description = "Compare energy per correct answer from published GPU measurements, and keep a local invoice benchmark. The offline path is a labeled fixture provider."
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }

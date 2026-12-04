@@ -22,6 +22,8 @@ class EvalCliTests(unittest.TestCase):
             self.assertEqual(code, 0, stdout.getvalue())
             text = stdout.getvalue()
             self.assertIn("inference SIMULATED", text)
+            self.assertIn("provider fixture", text)
+            self.assertIn("Not a model provider and not a meter", text)
             self.assertIn("insufficient evidence", text)
             report = json.loads((runs / "eval-mock-smoke.json").read_text(encoding="utf-8"))
             blob = json.dumps(report)

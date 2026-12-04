@@ -1,0 +1,982 @@
+{
+  "source": "https://raw.githubusercontent.com/MichiganNLP/language-energy-divide/aea8e554f6db03bfbacd5580da9d7c2ef120d4d8/results/belebele_canonical_Qwen3-8B_0shot.csv",
+  "source_sha256": "824c47bbc6a4f0f928daf4d101913ac0a7b77eced3beeabf82b6d3049ae3b5d7",
+  "rows": [
+    {
+      "id": "acm_Arab",
+      "name": "Mesopotamian Arabic",
+      "attempts": 900,
+      "strict": 1,
+      "lenient": 651,
+      "joules": 66765.43799996376
+    },
+    {
+      "id": "afr_Latn",
+      "name": "Afrikaans",
+      "attempts": 900,
+      "strict": 244,
+      "lenient": 785,
+      "joules": 54531.47600007057
+    },
+    {
+      "id": "als_Latn",
+      "name": "Tosk Albanian",
+      "attempts": 900,
+      "strict": 334,
+      "lenient": 731,
+      "joules": 188963.99500012398
+    },
+    {
+      "id": "amh_Ethi",
+      "name": "Amharic",
+      "attempts": 900,
+      "strict": 3,
+      "lenient": 383,
+      "joules": 1212566.1010000706
+    },
+    {
+      "id": "apc_Arab",
+      "name": "North Levantine Arabic",
+      "attempts": 900,
+      "strict": 0,
+      "lenient": 676,
+      "joules": 39436.53900003433
+    },
+    {
+      "id": "arb_Arab",
+      "name": "Modern Standard Arabic",
+      "attempts": 900,
+      "strict": 234,
+      "lenient": 727,
+      "joules": 28685.060000181198
+    },
+    {
+      "id": "arb_Latn",
+      "name": "Modern Standard Arabic (Latin)",
+      "attempts": 900,
+      "strict": 7,
+      "lenient": 325,
+      "joules": 118149.40799999237
+    },
+    {
+      "id": "ars_Arab",
+      "name": "Najdi Arabic",
+      "attempts": 900,
+      "strict": 418,
+      "lenient": 677,
+      "joules": 168121.49699997902
+    },
+    {
+      "id": "ary_Arab",
+      "name": "Moroccan Arabic",
+      "attempts": 900,
+      "strict": 3,
+      "lenient": 581,
+      "joules": 74622.22499990463
+    },
+    {
+      "id": "arz_Arab",
+      "name": "Egyptian Arabic",
+      "attempts": 900,
+      "strict": 732,
+      "lenient": 732,
+      "joules": 29162.78800010681
+    },
+    {
+      "id": "asm_Beng",
+      "name": "Assamese",
+      "attempts": 900,
+      "strict": 10,
+      "lenient": 604,
+      "joules": 445473.9800000191
+    },
+    {
+      "id": "azj_Latn",
+      "name": "N. Azerbaijani",
+      "attempts": 900,
+      "strict": 6,
+      "lenient": 636,
+      "joules": 101583.99699997902
+    },
+    {
+      "id": "bam_Latn",
+      "name": "Bambara",
+      "attempts": 900,
+      "strict": 3,
+      "lenient": 204,
+      "joules": 657298.0190000534
+    },
+    {
+      "id": "ben_Beng",
+      "name": "Bengali",
+      "attempts": 900,
+      "strict": 704,
+      "lenient": 705,
+      "joules": 285547.00900006294
+    },
+    {
+      "id": "ben_Latn",
+      "name": "Bengali (Latin)",
+      "attempts": 900,
+      "strict": 100,
+      "lenient": 269,
+      "joules": 269147.7309999466
+    },
+    {
+      "id": "bod_Tibt",
+      "name": "Tibetan",
+      "attempts": 900,
+      "strict": 2,
+      "lenient": 197,
+      "joules": 2966088.3940000534
+    },
+    {
+      "id": "bul_Cyrl",
+      "name": "Bulgarian",
+      "attempts": 900,
+      "strict": 809,
+      "lenient": 809,
+      "joules": 49233.06599998474
+    },
+    {
+      "id": "cat_Latn",
+      "name": "Catalan",
+      "attempts": 900,
+      "strict": 807,
+      "lenient": 807,
+      "joules": 38825.1930000782
+    },
+    {
+      "id": "ceb_Latn",
+      "name": "Cebuano",
+      "attempts": 900,
+      "strict": 0,
+      "lenient": 672,
+      "joules": 188421.53200006485
+    },
+    {
+      "id": "ces_Latn",
+      "name": "Czech",
+      "attempts": 900,
+      "strict": 199,
+      "lenient": 804,
+      "joules": 78617.24000000954
+    },
+    {
+      "id": "ckb_Arab",
+      "name": "Central Kurdish",
+      "attempts": 900,
+      "strict": 3,
+      "lenient": 304,
+      "joules": 301311.8220000267
+    },
+    {
+      "id": "dan_Latn",
+      "name": "Danish",
+      "attempts": 900,
+      "strict": 704,
+      "lenient": 801,
+      "joules": 52697.481999874115
+    },
+    {
+      "id": "deu_Latn",
+      "name": "German",
+      "attempts": 900,
+      "strict": 608,
+      "lenient": 829,
+      "joules": 37440.08899998665
+    },
+    {
+      "id": "ell_Grek",
+      "name": "Greek",
+      "attempts": 900,
+      "strict": 769,
+      "lenient": 780,
+      "joules": 172465.0799999237
+    },
+    {
+      "id": "eng_Latn",
+      "name": "English",
+      "attempts": 900,
+      "strict": 851,
+      "lenient": 851,
+      "joules": 20293.579999923706
+    },
+    {
+      "id": "est_Latn",
+      "name": "Estonian",
+      "attempts": 900,
+      "strict": 296,
+      "lenient": 686,
+      "joules": 58308.81500005722
+    },
+    {
+      "id": "eus_Latn",
+      "name": "Basque",
+      "attempts": 900,
+      "strict": 608,
+      "lenient": 608,
+      "joules": 36662.3180000782
+    },
+    {
+      "id": "fin_Latn",
+      "name": "Finnish",
+      "attempts": 900,
+      "strict": 224,
+      "lenient": 706,
+      "joules": 52646.7460000515
+    },
+    {
+      "id": "fra_Latn",
+      "name": "French",
+      "attempts": 900,
+      "strict": 1,
+      "lenient": 825,
+      "joules": 32295.59700012207
+    },
+    {
+      "id": "fuv_Latn",
+      "name": "Fulfulde",
+      "attempts": 900,
+      "strict": 1,
+      "lenient": 194,
+      "joules": 1225794.0080001354
+    },
+    {
+      "id": "gaz_Latn",
+      "name": "West Central Oromo",
+      "attempts": 900,
+      "strict": 0,
+      "lenient": 253,
+      "joules": 212107.64899992943
+    },
+    {
+      "id": "grn_Latn",
+      "name": "Guarani",
+      "attempts": 900,
+      "strict": 1,
+      "lenient": 306,
+      "joules": 58327.47299981117
+    },
+    {
+      "id": "guj_Gujr",
+      "name": "Gujarati",
+      "attempts": 900,
+      "strict": 1,
+      "lenient": 629,
+      "joules": 493386.9519999027
+    },
+    {
+      "id": "hat_Latn",
+      "name": "Haitian Creole",
+      "attempts": 900,
+      "strict": 1,
+      "lenient": 553,
+      "joules": 198922.16100001335
+    },
+    {
+      "id": "hau_Latn",
+      "name": "Hausa",
+      "attempts": 900,
+      "strict": 2,
+      "lenient": 215,
+      "joules": 502875.3059999943
+    },
+    {
+      "id": "heb_Hebr",
+      "name": "Hebrew",
+      "attempts": 900,
+      "strict": 689,
+      "lenient": 760,
+      "joules": 51499.14999985695
+    },
+    {
+      "id": "hin_Deva",
+      "name": "Hindi",
+      "attempts": 900,
+      "strict": 675,
+      "lenient": 683,
+      "joules": 146489.43799996376
+    },
+    {
+      "id": "hin_Latn",
+      "name": "Hindi (Latin)",
+      "attempts": 900,
+      "strict": 114,
+      "lenient": 600,
+      "joules": 230010.10800004005
+    },
+    {
+      "id": "hrv_Latn",
+      "name": "Croatian",
+      "attempts": 900,
+      "strict": 386,
+      "lenient": 759,
+      "joules": 49066.96000003815
+    },
+    {
+      "id": "hun_Latn",
+      "name": "Hungarian",
+      "attempts": 900,
+      "strict": 739,
+      "lenient": 772,
+      "joules": 99312.23600006104
+    },
+    {
+      "id": "hye_Armn",
+      "name": "Armenian",
+      "attempts": 900,
+      "strict": 5,
+      "lenient": 631,
+      "joules": 402437.9309999943
+    },
+    {
+      "id": "ibo_Latn",
+      "name": "Igbo",
+      "attempts": 900,
+      "strict": 2,
+      "lenient": 207,
+      "joules": 758442.9019999504
+    },
+    {
+      "id": "ilo_Latn",
+      "name": "Ilocano",
+      "attempts": 900,
+      "strict": 357,
+      "lenient": 375,
+      "joules": 412441.21799993515
+    },
+    {
+      "id": "ind_Latn",
+      "name": "Indonesian",
+      "attempts": 900,
+      "strict": 363,
+      "lenient": 765,
+      "joules": 30658.745000123978
+    },
+    {
+      "id": "isl_Latn",
+      "name": "Icelandic",
+      "attempts": 900,
+      "strict": 615,
+      "lenient": 615,
+      "joules": 251333.54800009727
+    },
+    {
+      "id": "ita_Latn",
+      "name": "Italian",
+      "attempts": 900,
+      "strict": 724,
+      "lenient": 812,
+      "joules": 45803.35600018501
+    },
+    {
+      "id": "jav_Latn",
+      "name": "Javanese",
+      "attempts": 900,
+      "strict": 207,
+      "lenient": 685,
+      "joules": 174790.75099992752
+    },
+    {
+      "id": "jpn_Jpan",
+      "name": "Japanese",
+      "attempts": 900,
+      "strict": 0,
+      "lenient": 704,
+      "joules": 54476.5640001297
+    },
+    {
+      "id": "kac_Latn",
+      "name": "Jingpho",
+      "attempts": 900,
+      "strict": 2,
+      "lenient": 233,
+      "joules": 312982.4769999981
+    },
+    {
+      "id": "kan_Knda",
+      "name": "Kannada",
+      "attempts": 900,
+      "strict": 6,
+      "lenient": 653,
+      "joules": 598790.7730000019
+    },
+    {
+      "id": "kat_Geor",
+      "name": "Georgian",
+      "attempts": 900,
+      "strict": 480,
+      "lenient": 480,
+      "joules": 93574.96599984169
+    },
+    {
+      "id": "kaz_Cyrl",
+      "name": "Kazakh",
+      "attempts": 900,
+      "strict": 465,
+      "lenient": 615,
+      "joules": 101065.79100012779
+    },
+    {
+      "id": "kea_Latn",
+      "name": "Kabuverdianu",
+      "attempts": 900,
+      "strict": 4,
+      "lenient": 528,
+      "joules": 58137.982999801636
+    },
+    {
+      "id": "khk_Cyrl",
+      "name": "Halh Mongolian",
+      "attempts": 900,
+      "strict": 2,
+      "lenient": 472,
+      "joules": 235448.0260000229
+    },
+    {
+      "id": "khm_Khmr",
+      "name": "Khmer",
+      "attempts": 900,
+      "strict": 2,
+      "lenient": 567,
+      "joules": 613915.2539999485
+    },
+    {
+      "id": "kin_Latn",
+      "name": "Kinyarwanda",
+      "attempts": 900,
+      "strict": 0,
+      "lenient": 263,
+      "joules": 497505.39299988747
+    },
+    {
+      "id": "kir_Cyrl",
+      "name": "Kyrgyz",
+      "attempts": 900,
+      "strict": 425,
+      "lenient": 425,
+      "joules": 409724.0610001087
+    },
+    {
+      "id": "kor_Hang",
+      "name": "Korean",
+      "attempts": 900,
+      "strict": 790,
+      "lenient": 790,
+      "joules": 58124.66700005531
+    },
+    {
+      "id": "lao_Laoo",
+      "name": "Lao",
+      "attempts": 900,
+      "strict": 5,
+      "lenient": 560,
+      "joules": 510570.6660001278
+    },
+    {
+      "id": "lin_Latn",
+      "name": "Lingala",
+      "attempts": 900,
+      "strict": 2,
+      "lenient": 251,
+      "joules": 73293.99799990654
+    },
+    {
+      "id": "lit_Latn",
+      "name": "Lithuanian",
+      "attempts": 900,
+      "strict": 753,
+      "lenient": 755,
+      "joules": 176041.74100017548
+    },
+    {
+      "id": "lug_Latn",
+      "name": "Ganda",
+      "attempts": 900,
+      "strict": 0,
+      "lenient": 241,
+      "joules": 412084.4859998226
+    },
+    {
+      "id": "luo_Latn",
+      "name": "Luo",
+      "attempts": 900,
+      "strict": 3,
+      "lenient": 222,
+      "joules": 356741.8229999542
+    },
+    {
+      "id": "lvs_Latn",
+      "name": "Latvian",
+      "attempts": 900,
+      "strict": 743,
+      "lenient": 752,
+      "joules": 85601.36899995804
+    },
+    {
+      "id": "mal_Mlym",
+      "name": "Malayalam",
+      "attempts": 900,
+      "strict": 656,
+      "lenient": 673,
+      "joules": 317108.91899991035
+    },
+    {
+      "id": "mar_Deva",
+      "name": "Marathi",
+      "attempts": 900,
+      "strict": 2,
+      "lenient": 688,
+      "joules": 187684.6019999981
+    },
+    {
+      "id": "mkd_Cyrl",
+      "name": "Macedonian",
+      "attempts": 900,
+      "strict": 745,
+      "lenient": 756,
+      "joules": 56774.00600004196
+    },
+    {
+      "id": "mlt_Latn",
+      "name": "Maltese",
+      "attempts": 900,
+      "strict": 515,
+      "lenient": 526,
+      "joules": 1412376.0650000572
+    },
+    {
+      "id": "mri_Latn",
+      "name": "Maori",
+      "attempts": 900,
+      "strict": 2,
+      "lenient": 289,
+      "joules": 317846.8410000801
+    },
+    {
+      "id": "mya_Mymr",
+      "name": "Burmese",
+      "attempts": 900,
+      "strict": 9,
+      "lenient": 421,
+      "joules": 716389.8140001297
+    },
+    {
+      "id": "nld_Latn",
+      "name": "Dutch",
+      "attempts": 900,
+      "strict": 31,
+      "lenient": 793,
+      "joules": 49215.4430000782
+    },
+    {
+      "id": "nob_Latn",
+      "name": "Norwegian Bokmal",
+      "attempts": 900,
+      "strict": 808,
+      "lenient": 811,
+      "joules": 44399.02200007439
+    },
+    {
+      "id": "npi_Deva",
+      "name": "Nepali",
+      "attempts": 900,
+      "strict": 5,
+      "lenient": 304,
+      "joules": 358420.617000103
+    },
+    {
+      "id": "npi_Latn",
+      "name": "Nepali (Latin)",
+      "attempts": 900,
+      "strict": 170,
+      "lenient": 354,
+      "joules": 244157.49799990654
+    },
+    {
+      "id": "nso_Latn",
+      "name": "Northern Sotho",
+      "attempts": 900,
+      "strict": 0,
+      "lenient": 271,
+      "joules": 353284.492000103
+    },
+    {
+      "id": "nya_Latn",
+      "name": "Nyanja",
+      "attempts": 900,
+      "strict": 1,
+      "lenient": 225,
+      "joules": 418739.19099998474
+    },
+    {
+      "id": "ory_Orya",
+      "name": "Odia",
+      "attempts": 900,
+      "strict": 0,
+      "lenient": 379,
+      "joules": 397197.10800004005
+    },
+    {
+      "id": "pan_Guru",
+      "name": "Eastern Panjabi",
+      "attempts": 900,
+      "strict": 660,
+      "lenient": 669,
+      "joules": 476415.4589998722
+    },
+    {
+      "id": "pbt_Arab",
+      "name": "Southern Pashto",
+      "attempts": 900,
+      "strict": 1,
+      "lenient": 364,
+      "joules": 3377773.0939998627
+    },
+    {
+      "id": "pes_Arab",
+      "name": "Western Persian",
+      "attempts": 900,
+      "strict": 575,
+      "lenient": 607,
+      "joules": 79670.5490000248
+    },
+    {
+      "id": "plt_Latn",
+      "name": "Plateau Malagasy",
+      "attempts": 900,
+      "strict": 1,
+      "lenient": 324,
+      "joules": 217436.19499993324
+    },
+    {
+      "id": "pol_Latn",
+      "name": "Polish",
+      "attempts": 900,
+      "strict": 27,
+      "lenient": 756,
+      "joules": 43540.79200005531
+    },
+    {
+      "id": "por_Latn",
+      "name": "Portuguese",
+      "attempts": 900,
+      "strict": 563,
+      "lenient": 812,
+      "joules": 28903.819999933243
+    },
+    {
+      "id": "ron_Latn",
+      "name": "Romanian",
+      "attempts": 900,
+      "strict": 794,
+      "lenient": 805,
+      "joules": 49891.25200009346
+    },
+    {
+      "id": "rus_Cyrl",
+      "name": "Russian",
+      "attempts": 900,
+      "strict": 818,
+      "lenient": 818,
+      "joules": 47550.1970000267
+    },
+    {
+      "id": "shn_Mymr",
+      "name": "Shan",
+      "attempts": 900,
+      "strict": 8,
+      "lenient": 95,
+      "joules": 3002805.0889999866
+    },
+    {
+      "id": "sin_Latn",
+      "name": "Sinhala (Latin)",
+      "attempts": 900,
+      "strict": 0,
+      "lenient": 289,
+      "joules": 338611.6019999981
+    },
+    {
+      "id": "sin_Sinh",
+      "name": "Sinhala",
+      "attempts": 900,
+      "strict": 10,
+      "lenient": 466,
+      "joules": 950674.5179998875
+    },
+    {
+      "id": "slk_Latn",
+      "name": "Slovak",
+      "attempts": 900,
+      "strict": 169,
+      "lenient": 705,
+      "joules": 71311.48200011253
+    },
+    {
+      "id": "slv_Latn",
+      "name": "Slovenian",
+      "attempts": 900,
+      "strict": 784,
+      "lenient": 785,
+      "joules": 172105.7119998932
+    },
+    {
+      "id": "sna_Latn",
+      "name": "Shona",
+      "attempts": 900,
+      "strict": 0,
+      "lenient": 257,
+      "joules": 341761.1779999733
+    },
+    {
+      "id": "snd_Arab",
+      "name": "Sindhi",
+      "attempts": 900,
+      "strict": 4,
+      "lenient": 549,
+      "joules": 1325976.3420000076
+    },
+    {
+      "id": "som_Latn",
+      "name": "Somali",
+      "attempts": 900,
+      "strict": 1,
+      "lenient": 288,
+      "joules": 84487.03400015831
+    },
+    {
+      "id": "sot_Latn",
+      "name": "Southern Sotho",
+      "attempts": 900,
+      "strict": 2,
+      "lenient": 288,
+      "joules": 423874.8029999733
+    },
+    {
+      "id": "spa_Latn",
+      "name": "Spanish",
+      "attempts": 900,
+      "strict": 554,
+      "lenient": 817,
+      "joules": 40926.36800003052
+    },
+    {
+      "id": "srp_Cyrl",
+      "name": "Serbian",
+      "attempts": 900,
+      "strict": 786,
+      "lenient": 788,
+      "joules": 65767.44299983978
+    },
+    {
+      "id": "ssw_Latn",
+      "name": "Swati",
+      "attempts": 900,
+      "strict": 5,
+      "lenient": 205,
+      "joules": 815150.4030001163
+    },
+    {
+      "id": "sun_Latn",
+      "name": "Sundanese",
+      "attempts": 900,
+      "strict": 319,
+      "lenient": 493,
+      "joules": 192992.8600001335
+    },
+    {
+      "id": "swe_Latn",
+      "name": "Swedish",
+      "attempts": 900,
+      "strict": 802,
+      "lenient": 806,
+      "joules": 40791.88100004196
+    },
+    {
+      "id": "swh_Latn",
+      "name": "Swahili",
+      "attempts": 900,
+      "strict": 2,
+      "lenient": 486,
+      "joules": 255009.5220000744
+    },
+    {
+      "id": "tam_Taml",
+      "name": "Tamil",
+      "attempts": 900,
+      "strict": 31,
+      "lenient": 619,
+      "joules": 468940.91400003433
+    },
+    {
+      "id": "tel_Telu",
+      "name": "Telugu",
+      "attempts": 900,
+      "strict": 395,
+      "lenient": 575,
+      "joules": 424407.15799999237
+    },
+    {
+      "id": "tgk_Cyrl",
+      "name": "Tajik",
+      "attempts": 900,
+      "strict": 3,
+      "lenient": 522,
+      "joules": 584092.8710000515
+    },
+    {
+      "id": "tgl_Latn",
+      "name": "Tagalog",
+      "attempts": 900,
+      "strict": 104,
+      "lenient": 671,
+      "joules": 33750.109999895096
+    },
+    {
+      "id": "tha_Thai",
+      "name": "Thai",
+      "attempts": 900,
+      "strict": 0,
+      "lenient": 743,
+      "joules": 92922.66600012779
+    },
+    {
+      "id": "tir_Ethi",
+      "name": "Tigrinya",
+      "attempts": 900,
+      "strict": 1,
+      "lenient": 228,
+      "joules": 2704104.8169999123
+    },
+    {
+      "id": "tsn_Latn",
+      "name": "Tswana",
+      "attempts": 900,
+      "strict": 2,
+      "lenient": 263,
+      "joules": 497913.117000103
+    },
+    {
+      "id": "tso_Latn",
+      "name": "Tsonga",
+      "attempts": 900,
+      "strict": 2,
+      "lenient": 262,
+      "joules": 317725.05900001526
+    },
+    {
+      "id": "tur_Latn",
+      "name": "Turkish",
+      "attempts": 900,
+      "strict": 742,
+      "lenient": 769,
+      "joules": 45259.986999988556
+    },
+    {
+      "id": "ukr_Cyrl",
+      "name": "Ukrainian",
+      "attempts": 900,
+      "strict": 786,
+      "lenient": 786,
+      "joules": 175052.81999993324
+    },
+    {
+      "id": "urd_Arab",
+      "name": "Urdu",
+      "attempts": 900,
+      "strict": 552,
+      "lenient": 661,
+      "joules": 246276.11100006104
+    },
+    {
+      "id": "urd_Latn",
+      "name": "Urdu (Latin)",
+      "attempts": 900,
+      "strict": 471,
+      "lenient": 473,
+      "joules": 219404.54800009727
+    },
+    {
+      "id": "uzn_Latn",
+      "name": "Northern Uzbek",
+      "attempts": 900,
+      "strict": 2,
+      "lenient": 663,
+      "joules": 187176.12599992752
+    },
+    {
+      "id": "vie_Latn",
+      "name": "Vietnamese",
+      "attempts": 900,
+      "strict": 116,
+      "lenient": 797,
+      "joules": 44986.261999845505
+    },
+    {
+      "id": "war_Latn",
+      "name": "Waray",
+      "attempts": 900,
+      "strict": 22,
+      "lenient": 534,
+      "joules": 183716.6660001278
+    },
+    {
+      "id": "wol_Latn",
+      "name": "Wolof",
+      "attempts": 900,
+      "strict": 1,
+      "lenient": 220,
+      "joules": 483437.3039999008
+    },
+    {
+      "id": "xho_Latn",
+      "name": "Xhosa",
+      "attempts": 900,
+      "strict": 1,
+      "lenient": 268,
+      "joules": 456877.43799996376
+    },
+    {
+      "id": "yor_Latn",
+      "name": "Yoruba",
+      "attempts": 900,
+      "strict": 0,
+      "lenient": 211,
+      "joules": 381543.24000000954
+    },
+    {
+      "id": "zho_Hans",
+      "name": "Simplified Chinese",
+      "attempts": 900,
+      "strict": 37,
+      "lenient": 806,
+      "joules": 40532.94499993324
+    },
+    {
+      "id": "zho_Hant",
+      "name": "Traditional Chinese",
+      "attempts": 900,
+      "strict": 340,
+      "lenient": 799,
+      "joules": 48659.60500001907
+    },
+    {
+      "id": "zsm_Latn",
+      "name": "Standard Malay",
+      "attempts": 900,
+      "strict": 624,
+      "lenient": 793,
+      "joules": 29673.142000198364
+    },
+    {
+      "id": "zul_Latn",
+      "name": "Zulu",
+      "attempts": 900,
+      "strict": 2,
+      "lenient": 258,
+      "joules": 860234.4269998074
+    }
+  ]
+}

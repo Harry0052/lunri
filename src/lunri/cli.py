@@ -112,7 +112,12 @@ def _parser() -> argparse.ArgumentParser:
     generate.add_argument("--output", type=Path, default=None)
 
     evaluate = commands.add_parser("eval", help="compare large, small, and cascade on one split")
-    evaluate.add_argument("--backend", choices=("mock", "ollama"), default="mock")
+    evaluate.add_argument(
+        "--backend",
+        choices=("mock", "ollama"),
+        default="mock",
+        help="mock is the fixture provider (simulated line parser); ollama calls a local model",
+    )
     evaluate.add_argument("--split", choices=("smoke", "dev", "heldout"), default="smoke")
     evaluate.add_argument("--strategy", choices=("all",) + STRATEGIES, default="all")
     evaluate.add_argument("--energy", choices=("off", "powermetrics"), default="off")
@@ -127,7 +132,11 @@ def _parser() -> argparse.ArgumentParser:
     fixture.add_argument("--json", action="store_true")
 
     prompt = commands.add_parser("prompt", help="grade a prompt, rewrite it, and compare models")
-    prompt.add_argument("--demo", action="store_true", help="run the packaged redundant prompt with the mock provider")
+    prompt.add_argument(
+        "--demo",
+        action="store_true",
+        help="run the packaged prompt on the fixture provider (simulated, not a live model)",
+    )
     prompt.add_argument("--text", default=None, help="prompt text")
     prompt.add_argument("--file", type=Path, default=None, help="read the prompt from a file")
     prompt.add_argument("--provider", default="mock")

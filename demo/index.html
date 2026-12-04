@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lunri compares GPU joules per correct answer from a published Qwen3-8B study. The offline fixture provider is labeled simulated.">
+  <meta name="theme-color" content="#f3f0e8">
+  <title>Lunri — energy per correct answer</title>
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" type="module"></script>
+</head>
+<body>
+<header>
+  <a class="logo" href="./">Lunri</a>
+  <p class="lang">Python CLI · static demo</p>
+  <nav>
+    <a href="https://github.com/Harry0052/lunri">GitHub</a>
+    <a href="https://lunri-benchmark.harrymalhi.chatgpt.site/">ChatGPT Sites mirror</a>
+  </nav>
+</header>
+<main>
+  <section class="hero" aria-labelledby="finding-title">
+    <p class="kicker">Published GPU measurement · not a Lunri invoice run</p>
+    <p class="figure" id="hero-figure" aria-hidden="true">…</p>
+    <h1 id="finding-title">Loading the pinned comparison…</h1>
+    <p class="lede" id="finding-detail">Qwen3-8B, zero-shot Belebele. The joules are the study’s device-0 total for each language, including items scored wrong.</p>
+    <div class="stats" id="stats"></div>
+    <p class="source" id="source-line"></p>
+    <p class="boundary">The chart uses device 0 from <a href="https://github.com/MichiganNLP/language-energy-divide/tree/aea8e554f6db03bfbacd5580da9d7c2ef120d4d8">The Language–Energy Divide</a>. The offline commands use a separate <a href="#fixture">fixture provider</a> and are labeled SIMULATED. They are not this measurement.</p>
+  </section>
+
+  <section class="panel" aria-labelledby="public-heading">
+    <div class="section-top">
+      <h2 id="public-heading">All 122 language runs</h2>
+      <span class="badge badge-measured">GPU 0 · recorded</span>
+    </div>
+    <div id="chart" class="chart"></div>
+    <p class="note" id="chart-note"></p>
+    <div class="controls">
+      <label>Language A <select id="left"></select></label>
+      <label>Language B <select id="right"></select></label>
+      <label>Scoring rule
+        <select id="scoring">
+          <option value="strict">Strict answer</option>
+          <option value="lenient">Lenient answer</option>
+        </select>
+      </label>
+      <label>Accuracy floor
+        <span class="range"><input id="floor" type="range" min="0" max="100" value="80"> <output id="floor-label" for="floor">80%</output></span>
+      </label>
+    </div>
+    <p id="source-status" role="status">Loading the public benchmark…</p>
+    <div id="cards" class="cards" aria-live="polite"></div>
+    <p class="note">Both cards use one model and the original whole-run energy. Changing the scoring rule changes the denominator only. The interval is a 95% Wilson interval for accuracy, not for energy. Zero correct answers leave joules per correct answer blank.</p>
+  </section>
+
+  <section class="panel" id="fixture" aria-labelledby="fixture-heading">
+    <div class="section-top">
+      <h2 id="fixture-heading">Fixture provider</h2>
+      <span class="badge badge-fixture">SIMULATED · not a meter</span>
+    </div>
+    <p><code>lunri prompt --demo</code> and <code>lunri eval --backend mock</code> call a fixture provider shipped with this repository: a deterministic line parser and a mock completer. That path does not call Qwen, Ollama, or any API. It does not sample a meter. A report from it stays labeled SIMULATED even when the counts look precise.</p>
+    <p>Open a <code>lunri eval</code> JSON file to check the label. The file stays in this browser. Nothing is uploaded.</p>
+    <label class="file">Lunri evaluation JSON <input id="local-file" type="file" accept=".json,application/json"></label>
+    <p id="local-status" role="status"></p>
+    <div id="local-cards" class="cards"></div>
+  </section>
+
+  <footer>
+    <a href="https://github.com/Harry0052/lunri">Lunri source · MIT</a>
+    <a href="data/LICENSE-Apache-2.0.txt">Dataset · Apache 2.0</a>
+    <a href="data/belebele.json">Prepared aggregates</a>
+    <a href="https://github.com/MichiganNLP/language-energy-divide/tree/aea8e554f6db03bfbacd5580da9d7c2ef120d4d8">Upstream study</a>
+  </footer>
+</main>
+<noscript>
+  <p>This page computes the comparison from <a href="data/belebele.json">the prepared aggregates</a>. Enable JavaScript to see it. The file is the pinned Qwen3-8B Belebele table from The Language–Energy Divide.</p>
+</noscript>
+</body>
+</html>

@@ -20,6 +20,10 @@ def render_report(body: dict) -> str:
     ]
     if body["inference_label"] == "SIMULATED":
         lines.append("The numbers below come from the deterministic line parser, not from Qwen or Ollama.")
+        lines.append(
+            "provider fixture: deterministic line parser shipped with Lunri. "
+            "Not a model provider and not a meter."
+        )
     for name, summary in body["strategies"].items():
         energy = summary["energy"]
         wilson = summary["wilson"]

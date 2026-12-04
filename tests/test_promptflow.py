@@ -264,4 +264,3 @@ class LiveProviderTests(unittest.TestCase):
         self.assertEqual(body["models"][0]["original"]["token_source"], "provider")
         self.assertIn("0.12", body["energy_note"])
         self.assertIn("ml.energy", body["energy_note"])
-
